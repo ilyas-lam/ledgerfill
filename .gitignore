@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.db
+.streamlit/secrets.toml
+.DS_Store
+.idea/
+.vscode/
+~$*.xlsx
