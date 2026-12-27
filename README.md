@@ -4,8 +4,11 @@ Every invoice a company receives needs an account code: 626 for telecoms, 6251 f
 
 LedgerFill learns from the rows that are already coded, fills the blanks in an Excel ledger, and **leaves the cell empty when it isn't sure**. In accounting, a blank is better than a wrong number.
 
-<!-- Drag the demo video here, then delete the screenshot line below -->
-![A ledger with a filled account and the reason for it](docs/ledger.png)
+## Demo
+
+PASTE DEMO HERE
+
+In the video, 200 invoices have no account. One click fills 168 of them and leaves 32 for me to check. Kestrel Partners is a supplier the model has never seen, so it says "No idea" instead of guessing. I correct two of its invoices, and the model fills the other eight.
 
 ## Does it work?
 
@@ -125,7 +128,6 @@ ledgerfill/     Excel reading and writing, model, database
 sql/            Schema and reports
 data/           Sample ledger, its answers and account names
 scripts/        Creates the sample data
-docs/           Screenshot
 tests/          Tests
 ```
 
