@@ -6,7 +6,7 @@ LedgerFill learns from the rows that are already coded, fills the blanks in an E
 
 ## Demo
 
-PASTE DEMO HERE
+https://github.com/user-attachments/assets/43258529-d621-4fde-86e7-069e5baf5f05
 
 In the video, 200 invoices have no account. One click fills 168 of them and leaves 32 for me to check. Kestrel Partners is a supplier the model has never seen, so it says "No idea" instead of guessing. I correct two of its invoices, and the model fills the other eight.
 
